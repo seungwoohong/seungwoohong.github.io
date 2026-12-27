@@ -112,7 +112,7 @@ export const experiences: Experience[] = [
   {
     company: "원더풀플랫폼 (Wonderful Platform)",
     role: "Frontend Engineer",
-    period: "2018.09 — 2019.08",
+    period: "2018.09 — 2019.03",
     location: "Seoul",
     summary: "자사 여러 앱에서 공용으로 활용되는 챗봇 플랫폼을 개발·운영했습니다.",
     focus: [
